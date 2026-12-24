@@ -18,7 +18,7 @@ let package = Package(
         // Dependencies declare other packages that this package depends on.
         .package(
             url: "https://github.com/blueseasx/BlueSeaSDK-Swift-Package.git",
-            exact: "1.9.1"
+            exact: "1.10.1"
         ),
         .package(
             url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
@@ -38,8 +38,8 @@ let package = Package(
             ),
             .binaryTarget(
                 name: "BlueSeaAdmobAdapter",
-                url: "https://sdk.cdn.blueseasx.com/ios/V1.9.1/2026101000/adapter-V1.9.1.0/BlueSeaAdmobAdapter.xcframework.zip",
-                checksum: "d09030167a107778447aad2717c2126e21d2bc6c611cc73bed0f503135a7ee65"
+                url: "https://sdk.cdn.blueseasx.com/ios/V1.10.1/adapter-V1.10.1.0/BlueSeaAdmobAdapter.xcframework.zip",
+                checksum: "f28a490df5d962a2dcc9a39fbd78d707521bf3aca8b6aaa987dacc57116053bb"
             ),
         ]
 )
